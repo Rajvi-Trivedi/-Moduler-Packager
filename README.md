@@ -1,4 +1,4 @@
-# Moduler & Packager – Multi-Utility Toolkit
+# Moduler & Packager – Multi-Utility Toolkit (Python Project)
 
 ## Project Overview
 
